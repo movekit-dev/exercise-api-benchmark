@@ -1,0 +1,680 @@
+{
+  "schemaVersion": "1.0.0",
+  "maintainerDisclosure": "Maintained by MoveKit (https://movekit.com). Providers are ordered alphabetically with no editorial ranking. Every HTTP status, public catalog count, media byte size, dimension, and documentation assertion is verified live by running `node scripts/run-benchmark.mjs`.",
+  "endpoints": [
+    {
+      "id": "movekit-repo",
+      "provider": "MoveKit",
+      "label": "movekit-dev/exercise-database (GitHub)",
+      "url": "https://github.com/movekit-dev/exercise-database",
+      "method": "GET",
+      "expectStatus": 200,
+      "kind": "repository"
+    },
+    {
+      "id": "movekit-catalog",
+      "provider": "MoveKit",
+      "label": "movekit.com/catalog.json",
+      "url": "https://movekit.com/catalog.json",
+      "method": "GET",
+      "expectStatus": 200,
+      "kind": "catalog-json"
+    },
+    {
+      "id": "movekit-mcp",
+      "provider": "MoveKit",
+      "label": "movekit.com/mcp/catalog (MCP initialize, no key)",
+      "url": "https://movekit.com/mcp/catalog",
+      "method": "POST",
+      "headers": {
+        "Content-Type": "application/json",
+        "Accept": "application/json, text/event-stream"
+      },
+      "body": {
+        "jsonrpc": "2.0",
+        "id": 1,
+        "method": "initialize",
+        "params": {
+          "protocolVersion": "2025-03-26",
+          "capabilities": {},
+          "clientInfo": { "name": "exercise-api-benchmark", "version": "1.0.0" }
+        }
+      },
+      "expectStatus": 200,
+      "kind": "mcp-endpoint"
+    },
+    {
+      "id": "free-exercise-db-repo",
+      "provider": "free-exercise-db",
+      "label": "yuhonas/free-exercise-db (GitHub)",
+      "url": "https://github.com/yuhonas/free-exercise-db",
+      "method": "GET",
+      "expectStatus": 200,
+      "kind": "repository"
+    },
+    {
+      "id": "hasaneyldrm-repo",
+      "provider": "hasaneyldrm/exercises-dataset",
+      "label": "hasaneyldrm/exercises-dataset (GitHub)",
+      "url": "https://github.com/hasaneyldrm/exercises-dataset",
+      "method": "GET",
+      "expectStatus": 200,
+      "kind": "repository"
+    },
+    {
+      "id": "repdb-repo",
+      "provider": "RepDB",
+      "label": "RepDB/exercise-dataset (GitHub)",
+      "url": "https://github.com/RepDB/exercise-dataset",
+      "method": "GET",
+      "expectStatus": 200,
+      "kind": "repository"
+    },
+    {
+      "id": "wger-api",
+      "provider": "wger",
+      "label": "wger.de/api/v2/",
+      "url": "https://wger.de/api/v2/",
+      "method": "GET",
+      "expectStatus": 200,
+      "kind": "rest-api"
+    },
+    {
+      "id": "exercisedb-repo",
+      "provider": "ExerciseDB (AscendAPI)",
+      "label": "exercisedb/exercisedb-api (GitHub)",
+      "url": "https://github.com/exercisedb/exercisedb-api",
+      "method": "GET",
+      "expectStatus": 200,
+      "kind": "repository"
+    },
+    {
+      "id": "exercisedb-oss-api",
+      "provider": "ExerciseDB (AscendAPI)",
+      "label": "oss.exercisedb.dev/api/v1/exercises",
+      "url": "https://oss.exercisedb.dev/api/v1/exercises?limit=1",
+      "method": "GET",
+      "expectStatus": 200,
+      "kind": "rest-api"
+    },
+    {
+      "id": "jakobdrist-dmca",
+      "provider": "JakobDrist/exercisedb-api",
+      "label": "JakobDrist/exercisedb-api (GitHub DMCA check)",
+      "url": "https://github.com/JakobDrist/exercisedb-api",
+      "method": "GET",
+      "expectStatus": 451,
+      "allowNon200": true,
+      "kind": "repository-dmca",
+      "note": "Blocked with HTTP 451 Unavailable For Legal Reasons (GitHub DMCA notice: github.com/github/dmca/blob/master/2025/11/2025-11-24-exercisedb.md)"
+    },
+    {
+      "id": "workoutx-llms",
+      "provider": "WorkoutX API",
+      "label": "workoutxapp.com/llms-full.txt",
+      "url": "https://workoutxapp.com/llms-full.txt",
+      "method": "GET",
+      "expectStatus": 200,
+      "kind": "docs"
+    },
+    {
+      "id": "workoutx-mcp",
+      "provider": "WorkoutX API",
+      "label": "api.workoutxapp.com/mcp (MCP tools/call, no key)",
+      "url": "https://api.workoutxapp.com/mcp",
+      "method": "POST",
+      "headers": {
+        "Content-Type": "application/json",
+        "Accept": "application/json, text/event-stream"
+      },
+      "body": {
+        "jsonrpc": "2.0",
+        "id": 1,
+        "method": "tools/call",
+        "params": {
+          "name": "search_exercises",
+          "arguments": { "query": "bench press" }
+        }
+      },
+      "expectStatus": 200,
+      "kind": "mcp-endpoint",
+      "note": "Tool discovery works keyless; tools/call without X-WorkoutX-Key returns JSON-RPC isError: true requesting an API key"
+    },
+    {
+      "id": "musclewiki-llms",
+      "provider": "MuscleWiki API",
+      "label": "api.musclewiki.com/llms-full.txt",
+      "url": "https://api.musclewiki.com/llms-full.txt",
+      "method": "GET",
+      "expectStatus": 200,
+      "kind": "docs"
+    },
+    {
+      "id": "ymove-page",
+      "provider": "YMove Exercise API",
+      "label": "ymove.app/exercise-api",
+      "url": "https://ymove.app/exercise-api",
+      "method": "GET",
+      "expectStatus": 200,
+      "kind": "docs"
+    },
+    {
+      "id": "ymove-openapi",
+      "provider": "YMove Exercise API",
+      "label": "exercise-api.ymove.app/api/v2/openapi.json",
+      "url": "https://exercise-api.ymove.app/api/v2/openapi.json",
+      "method": "GET",
+      "expectStatus": 200,
+      "kind": "openapi"
+    },
+    {
+      "id": "ymove-mcp",
+      "provider": "YMove Exercise API",
+      "label": "exercise-api.ymove.app/mcp (MCP initialize, no key)",
+      "url": "https://exercise-api.ymove.app/mcp",
+      "method": "POST",
+      "headers": {
+        "Content-Type": "application/json",
+        "Accept": "application/json, text/event-stream"
+      },
+      "body": {
+        "jsonrpc": "2.0",
+        "id": 1,
+        "method": "initialize",
+        "params": {
+          "protocolVersion": "2025-03-26",
+          "capabilities": {},
+          "clientInfo": { "name": "exercise-api-benchmark", "version": "1.0.0" }
+        }
+      },
+      "expectStatus": 401,
+      "allowNon200": true,
+      "kind": "mcp-endpoint",
+      "note": "Returns HTTP 401 without X-API-Key header"
+    }
+  ],
+  "mediaBenchmarks": {
+    "crossDataset": [
+      {
+        "exercise": "Barbell Bench Press",
+        "provider": "ExerciseDB V1 OSS",
+        "variant": "180px animated GIF (public free tier)",
+        "motion": "animated",
+        "files": [
+          "https://static.exercisedb.dev/media/EIeI8Vf.gif"
+        ]
+      },
+      {
+        "exercise": "Barbell Bench Press",
+        "provider": "free-exercise-db",
+        "variant": "2 static JPG stills (0.jpg + 1.jpg)",
+        "motion": "static",
+        "files": [
+          "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Barbell_Bench_Press_-_Medium_Grip/0.jpg",
+          "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Barbell_Bench_Press_-_Medium_Grip/1.jpg"
+        ]
+      },
+      {
+        "exercise": "Barbell Bench Press",
+        "provider": "hasaneyldrm/exercises-dataset",
+        "variant": "180px animated GIF (GymVisual)",
+        "motion": "animated",
+        "files": [
+          "https://raw.githubusercontent.com/hasaneyldrm/exercises-dataset/main/videos/0025-EIeI8Vf.gif"
+        ]
+      },
+      {
+        "exercise": "Barbell Bench Press",
+        "provider": "MoveKit",
+        "variant": "480p H.264 MP4 preview (watermarked)",
+        "motion": "animated",
+        "files": [
+          "https://previews.movekit.com/exercises/barbell-bench-press/video.mp4"
+        ]
+      },
+      {
+        "exercise": "Barbell Bench Press",
+        "provider": "RepDB",
+        "variant": "2 static 512px flat WebP stills (start + peak)",
+        "motion": "static",
+        "files": [
+          "https://raw.githubusercontent.com/RepDB/exercise-dataset/main/images/flat/bench-press-start.webp",
+          "https://raw.githubusercontent.com/RepDB/exercise-dataset/main/images/flat/bench-press-peak.webp"
+        ]
+      },
+      {
+        "exercise": "Push-Up",
+        "provider": "ExerciseDB V1 OSS",
+        "variant": "180px animated GIF (public free tier)",
+        "motion": "animated",
+        "files": [
+          "https://static.exercisedb.dev/media/I4hDWkc.gif"
+        ]
+      },
+      {
+        "exercise": "Push-Up",
+        "provider": "free-exercise-db",
+        "variant": "2 static JPG stills (0.jpg + 1.jpg)",
+        "motion": "static",
+        "files": [
+          "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Pushups/0.jpg",
+          "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Pushups/1.jpg"
+        ]
+      },
+      {
+        "exercise": "Push-Up",
+        "provider": "hasaneyldrm/exercises-dataset",
+        "variant": "180px animated GIF (GymVisual)",
+        "motion": "animated",
+        "files": [
+          "https://raw.githubusercontent.com/hasaneyldrm/exercises-dataset/main/videos/0662-I4hDWkc.gif"
+        ]
+      },
+      {
+        "exercise": "Push-Up",
+        "provider": "MoveKit",
+        "variant": "480p H.264 MP4 preview (watermarked)",
+        "motion": "animated",
+        "files": [
+          "https://previews.movekit.com/exercises/push-up/video.mp4"
+        ]
+      },
+      {
+        "exercise": "Push-Up",
+        "provider": "RepDB",
+        "variant": "2 static 512px flat WebP stills (start + peak)",
+        "motion": "static",
+        "files": [
+          "https://raw.githubusercontent.com/RepDB/exercise-dataset/main/images/flat/push-up-start.webp",
+          "https://raw.githubusercontent.com/RepDB/exercise-dataset/main/images/flat/push-up-peak.webp"
+        ]
+      },
+      {
+        "exercise": "Barbell Squat",
+        "provider": "ExerciseDB V1 OSS",
+        "variant": "180px animated GIF (public free tier)",
+        "motion": "animated",
+        "files": [
+          "https://static.exercisedb.dev/media/qXTaZnJ.gif"
+        ]
+      },
+      {
+        "exercise": "Barbell Squat",
+        "provider": "free-exercise-db",
+        "variant": "2 static JPG stills (0.jpg + 1.jpg)",
+        "motion": "static",
+        "files": [
+          "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Barbell_Squat/0.jpg",
+          "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Barbell_Squat/1.jpg"
+        ]
+      },
+      {
+        "exercise": "Barbell Squat",
+        "provider": "hasaneyldrm/exercises-dataset",
+        "variant": "180px animated GIF (GymVisual)",
+        "motion": "animated",
+        "files": [
+          "https://raw.githubusercontent.com/hasaneyldrm/exercises-dataset/main/videos/0043-qXTaZnJ.gif"
+        ]
+      },
+      {
+        "exercise": "Barbell Squat",
+        "provider": "MoveKit",
+        "variant": "480p H.264 MP4 preview (watermarked)",
+        "motion": "animated",
+        "files": [
+          "https://previews.movekit.com/exercises/barbell-squat/video.mp4"
+        ]
+      },
+      {
+        "exercise": "Barbell Squat",
+        "provider": "RepDB",
+        "variant": "2 static 512px flat WebP stills (start + peak)",
+        "motion": "static",
+        "files": [
+          "https://raw.githubusercontent.com/RepDB/exercise-dataset/main/images/flat/squat-start.webp",
+          "https://raw.githubusercontent.com/RepDB/exercise-dataset/main/images/flat/squat-peak.webp"
+        ]
+      }
+    ],
+    "codecScalingBenchPress": [
+      {
+        "provider": "ExerciseDB V1 OSS",
+        "variant": "180p GIF (official free OSS sample)",
+        "url": "https://static.exercisedb.dev/media/EIeI8Vf.gif",
+        "sourceDoc": "https://docs.ascendapi.com/products/edb-v1/overview.md"
+      },
+      {
+        "provider": "ExerciseDB V1 Paid",
+        "variant": "360p GIF (official docs sample)",
+        "url": "https://assets.exercisedb.dev/media/qU7GQpl.gif",
+        "sourceDoc": "https://docs.ascendapi.com/products/edb-v1/overview.md"
+      },
+      {
+        "provider": "ExerciseDB V1 Paid",
+        "variant": "480p GIF (official docs sample)",
+        "url": "https://assets.exercisedb.dev/media/bqZjg7F.gif",
+        "sourceDoc": "https://docs.ascendapi.com/products/edb-v1/overview.md"
+      },
+      {
+        "provider": "ExerciseDB V1 Paid",
+        "variant": "720p GIF (official docs sample)",
+        "url": "https://assets.exercisedb.dev/media/Ec7u4jR.gif",
+        "sourceDoc": "https://docs.ascendapi.com/products/edb-v1/overview.md"
+      },
+      {
+        "provider": "ExerciseDB V1 Paid",
+        "variant": "1080p GIF (official docs sample)",
+        "url": "https://assets.exercisedb.dev/media/q61OKxC.gif",
+        "sourceDoc": "https://docs.ascendapi.com/products/edb-v1/overview.md"
+      },
+      {
+        "provider": "MoveKit",
+        "variant": "480p H.264 MP4 preview (watermarked)",
+        "url": "https://previews.movekit.com/exercises/barbell-bench-press/video.mp4",
+        "sourceDoc": "https://movekit.com/catalog.json"
+      },
+      {
+        "provider": "ExerciseDB V2",
+        "variant": "540p H.264 MP4 (official docs sample)",
+        "url": "https://cdn.exercisedb.dev/videos/Trn4QDW/41n2hxnFMotsXTj3__Barbell-Bench-Press_Chest2_.mp4",
+        "sourceDoc": "https://docs.ascendapi.com/products/edb-v2/overview.md"
+      }
+    ]
+  },
+  "policyAssertions": [
+    {
+      "id": "exercisedb-weekly-rotation",
+      "provider": "ExerciseDB (AscendAPI)",
+      "claim": "Media asset URLs rotate weekly on Monday at 00:00 UTC",
+      "url": "https://docs.ascendapi.com/guides/caching.md",
+      "needle": "Monday at 00:00 UTC"
+    },
+    {
+      "id": "free-exercise-db-public-domain",
+      "provider": "free-exercise-db",
+      "claim": "Unlicense public domain dedication",
+      "url": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/LICENSE.md",
+      "needle": "released into the public domain"
+    },
+    {
+      "id": "hasaneyldrm-media-exception",
+      "provider": "hasaneyldrm/exercises-dataset",
+      "claim": "Cloning repository does not grant GymVisual media license",
+      "url": "https://raw.githubusercontent.com/hasaneyldrm/exercises-dataset/main/NOTICE.md",
+      "needle": "cloning this repo is not a license"
+    },
+    {
+      "id": "movekit-metadata-ccby",
+      "provider": "MoveKit",
+      "claim": "Structured metadata repo licensed under CC BY 4.0 (media excluded)",
+      "url": "https://raw.githubusercontent.com/movekit-dev/exercise-database/main/NOTICE",
+      "needle": "Licensed under CC BY 4.0"
+    },
+    {
+      "id": "movekit-paid-self-hosting",
+      "provider": "MoveKit",
+      "claim": "Paid license allows offline playback and self-hosting on licensee storage or CDN",
+      "url": "https://movekit.com/license",
+      "needle": "storage or a delivery network the Licensee controls"
+    },
+    {
+      "id": "musclewiki-no-storage",
+      "provider": "MuscleWiki API",
+      "claim": "No permanent local or remote storage of media",
+      "url": "https://api.musclewiki.com/llms-full.txt",
+      "needle": "No permanent local or remote storage of media"
+    },
+    {
+      "id": "musclewiki-token-15m",
+      "provider": "MuscleWiki API",
+      "claim": "Stream media tokens default to a 15-minute lifetime",
+      "url": "https://api.musclewiki.com/llms-full.txt",
+      "needle": "15-minute lifetime"
+    },
+    {
+      "id": "repdb-no-redistribution",
+      "provider": "RepDB",
+      "claim": "Free tier allows commercial in-app use with attribution; no dataset redistribution",
+      "url": "https://raw.githubusercontent.com/RepDB/exercise-dataset/main/LICENSE-DATA.md",
+      "needle": "No redistribution as a dataset"
+    },
+    {
+      "id": "workoutx-no-self-hosting",
+      "provider": "WorkoutX API",
+      "claim": "Downloading or self-hosting media is not permitted on any plan",
+      "url": "https://workoutxapp.com/llms-full.txt",
+      "needle": "is not permitted on any plan"
+    },
+    {
+      "id": "workoutx-24h-expiry",
+      "provider": "WorkoutX API",
+      "claim": "Signed media links expire after 24 to 25 hours",
+      "url": "https://workoutxapp.com/llms-full.txt",
+      "needle": "expire 24"
+    },
+    {
+      "id": "ymove-48h-expiry",
+      "provider": "YMove Exercise API",
+      "claim": "Pre-signed MP4 and HLS URLs expire after 48 hours",
+      "url": "https://exercise-api.ymove.app/api/v2/openapi.json",
+      "needle": "Expires after 48 hours"
+    },
+    {
+      "id": "ymove-separate-self-host",
+      "provider": "YMove Exercise API",
+      "claim": "Self-hosting video files requires a separate license outside standard API plans",
+      "url": "https://ymove.app/exercise-api/license",
+      "needle": "Self-hosting is a separate license"
+    }
+  ],
+  "providers": [
+    {
+      "id": "exercisedb",
+      "name": "ExerciseDB (AscendAPI)",
+      "category": "Commercial API + Free OSS Tier",
+      "homepage": "https://docs.ascendapi.com/products/edb-v1/overview.md",
+      "exerciseCount": {
+        "liveCountKey": "exercisedbOss",
+        "documented": "1,500 (V1 free OSS API); 2,000+ (V1 RapidAPI paid); 11,000+ exercises and 15,000+ videos (V2)",
+        "sourceUrl": "https://docs.ascendapi.com/products/edb-v2/overview.md"
+      },
+      "mediaFormat": "V1 free: 180x180 GIF (12 frames); V1 paid: 360p to 1080p PNG and GIF; V2: 360p to 1080p WebP images and H.264 MP4 video (watermarked on free tier)",
+      "measuredSampleKey": "ExerciseDB V1 OSS",
+      "measuredSampleLabel": "180p free GIF",
+      "selfHostingAndOffline": "No on standard plans; caching only on plans that explicitly permit it; persistent storage and bulk downloads require contacting hello@ascendapi.com",
+      "selfHostingQuote": "For requirements such as persistent storage, bulk downloads ... please contact us at hello@ascendapi.com",
+      "selfHostingSourceUrl": "https://docs.ascendapi.com/guides/caching.md",
+      "tokenExpiry": "Media asset URLs rotate weekly every Monday at 00:00 UTC; cached URLs must expire before rotation",
+      "tokenExpirySourceUrl": "https://docs.ascendapi.com/guides/caching.md",
+      "apiKeyRequired": "No key for V1 free OSS endpoint (oss.exercisedb.dev); RapidAPI / AscendAPI key required for V1 paid and V2",
+      "mcpSupport": "No first-party MCP server documented",
+      "pricingModel": "Free V1 OSS tier; recurring RapidAPI / AscendAPI subscription tiers for V1 paid and V2",
+      "pricingSourceUrl": "https://docs.ascendapi.com/products/edb-v1/overview.md"
+    },
+    {
+      "id": "free-exercise-db",
+      "name": "free-exercise-db (yuhonas)",
+      "category": "Open Dataset (GitHub)",
+      "homepage": "https://github.com/yuhonas/free-exercise-db",
+      "exerciseCount": {
+        "liveCountKey": "freeExerciseDb",
+        "documented": "800+ exercises (live JSON count verified on every run)",
+        "sourceUrl": "https://github.com/yuhonas/free-exercise-db"
+      },
+      "mediaFormat": "2 static JPG photos per exercise (no video, no animated GIF)",
+      "measuredSampleKey": "free-exercise-db",
+      "measuredSampleLabel": "2 static JPGs",
+      "selfHostingAndOffline": "Yes: full self-hosting, offline bundling, modification, and commercial use permitted under Unlicense (public domain)",
+      "selfHostingQuote": "This is free and unencumbered software released into the public domain.",
+      "selfHostingSourceUrl": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/LICENSE.md",
+      "tokenExpiry": "None (static files in GitHub repo)",
+      "tokenExpirySourceUrl": "https://github.com/yuhonas/free-exercise-db",
+      "apiKeyRequired": "No (static JSON and JPG files; no hosted API)",
+      "mcpSupport": "None (static repository)",
+      "pricingModel": "Free (Unlicense, public domain, no attribution required)",
+      "pricingSourceUrl": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/LICENSE.md"
+    },
+    {
+      "id": "hasaneyldrm",
+      "name": "hasaneyldrm/exercises-dataset",
+      "category": "Open Dataset (GitHub)",
+      "homepage": "https://github.com/hasaneyldrm/exercises-dataset",
+      "exerciseCount": {
+        "liveCountKey": "hasaneyldrm",
+        "documented": "1,324 exercises with 10 instruction languages",
+        "sourceUrl": "https://github.com/hasaneyldrm/exercises-dataset"
+      },
+      "mediaFormat": "180x180 JPG thumbnail and 180x180 animated GIF (12 frames, GymVisual media)",
+      "measuredSampleKey": "hasaneyldrm/exercises-dataset",
+      "measuredSampleLabel": "180p GIF",
+      "selfHostingAndOffline": "Text and schema are MIT; media is excluded by LICENSE MEDIA EXCEPTION and governed by GymVisual terms (\"cloning this repo is not a license\")",
+      "selfHostingQuote": "This repository does not grant you any rights to the media beyond what Gym visual's terms allow: cloning this repo is not a license.",
+      "selfHostingSourceUrl": "https://raw.githubusercontent.com/hasaneyldrm/exercises-dataset/main/NOTICE.md",
+      "tokenExpiry": "None for static repo files (subject to GymVisual license compliance)",
+      "tokenExpirySourceUrl": "https://raw.githubusercontent.com/hasaneyldrm/exercises-dataset/main/NOTICE.md",
+      "apiKeyRequired": "No (static JSON and media files on GitHub)",
+      "mcpSupport": "None (static repository)",
+      "pricingModel": "Free MIT for text/schema; commercial media rights must be obtained from GymVisual where required",
+      "pricingSourceUrl": "https://raw.githubusercontent.com/hasaneyldrm/exercises-dataset/main/NOTICE.md"
+    },
+    {
+      "id": "movekit",
+      "name": "MoveKit",
+      "category": "Commercial Asset Library + API + Open Metadata Repo",
+      "homepage": "https://movekit.com/docs",
+      "exerciseCount": {
+        "liveCountKey": "movekit",
+        "documented": "697 exercises (live catalog.json count verified on every run)",
+        "sourceUrl": "https://movekit.com/catalog.json"
+      },
+      "mediaFormat": "Paid: high-resolution loopable (not seamless) 3D H.264 MP4, exact first-frame PNG posters, print stills (single anatomical model). Public repo: metadata only + watermarked 480p (864x480) MP4 previews",
+      "measuredSampleKey": "MoveKit",
+      "measuredSampleLabel": "480p MP4 preview",
+      "selfHostingAndOffline": "Yes on paid license: perpetual commercial use, offline playback, and self-hosting on buyer storage or CDN. Public metadata repo is CC BY 4.0; watermarked previews are dev/staging/evaluation only",
+      "selfHostingQuote": "delivering the files to end users' browsers and devices for playback or display within those products, also offline, from the Licensee's own app or site or from storage or a delivery network the Licensee controls",
+      "selfHostingSourceUrl": "https://movekit.com/license",
+      "tokenExpiry": "None for downloaded/self-hosted paid files; pack archive download signed URLs expire in 3,600 seconds; optional Hosted URLs stay active while subscribed",
+      "tokenExpirySourceUrl": "https://movekit.com/docs",
+      "apiKeyRequired": "No key for catalog.json, public /mcp/catalog, or sample SDK import; Bearer API key (included with any purchase) for owned downloads and optional Hosted embeds",
+      "mcpSupport": "First-party remote Streamable HTTP MCP at https://movekit.com/mcp/catalog (no API key required; live verified HTTP 200)",
+      "pricingModel": "One-time purchase: $4.99 individual clips or packs from $199 (Starter, 175) to $399 (Complete Pack, 697), including API access and 12 months of qualifying new releases. Optional MoveKit Hosted delivery add-on from $29/mo (25 GB) to $299/mo (500 GB) US list, localized by country",
+      "pricingSourceUrl": "https://movekit.com/pricing"
+    },
+    {
+      "id": "musclewiki",
+      "name": "MuscleWiki API",
+      "category": "Commercial Hosted REST API",
+      "homepage": "https://api.musclewiki.com/docs",
+      "exerciseCount": {
+        "liveCountKey": null,
+        "documented": "1,900+ exercises across 14 languages (male and female, front and side angles)",
+        "sourceUrl": "https://api.musclewiki.com/llms-full.txt"
+      },
+      "mediaFormat": "Filmed multi-angle videos (front and side, male and female models) plus muscle bodymap images on Professional and Enterprise tiers",
+      "measuredSampleKey": null,
+      "sampleSizeFallback": "API key required (media streams gated)",
+      "selfHostingAndOffline": "No: videos are transient stream-only (\"No permanent local or remote storage of media\"); text cacheable up to 30 days, images up to 24 hours; required legal disclosure and embedded video branding",
+      "selfHostingQuote": "videos transient only (browser cache and in-memory playback buffers). No permanent local or remote storage of media.",
+      "selfHostingSourceUrl": "https://api.musclewiki.com/llms-full.txt",
+      "tokenExpiry": "Stream URLs require X-API-Key header or minted ?token= media token (\"Tokens default to a 15-minute lifetime\")",
+      "tokenExpirySourceUrl": "https://api.musclewiki.com/llms-full.txt",
+      "apiKeyRequired": "Yes (X-API-Key header, mw_ prefix). Free BASIC tier is Playground-only and cannot call the API directly; direct API keys start at $10/mo",
+      "mcpSupport": "First-party local stdio MCP package (npx @musclewiki/mcp, 14 tools; requires paid TESTING-tier or higher API key)",
+      "pricingModel": "Monthly subscription (25% off annual): BASIC Free (Playground only), TESTING $10/mo (1K calls), GROWTH $39.99/mo (30K calls), PROFESSIONAL $99.99/mo (100K calls), ENTERPRISE $199.99/mo (300K calls), Custom",
+      "pricingSourceUrl": "https://api.musclewiki.com/llms-full.txt"
+    },
+    {
+      "id": "repdb",
+      "name": "RepDB",
+      "category": "Open Free-Tier Dataset + Commercial Bundles",
+      "homepage": "https://repdb.co",
+      "exerciseCount": {
+        "liveCountKey": "repdb",
+        "documented": "708 exercises in free GitHub repo; 728 exercises in paid Standard bundle",
+        "sourceUrl": "https://repdb.co/pricing"
+      },
+      "mediaFormat": "Free tier: 512x512 static flat WebP pairs (start + peak). Paid Standard: 1024px stills + transparent WebP animation masters (3.2 MB median) + 512px white-bg MP4 copies (89 KB median, 571 animated clips)",
+      "measuredSampleKey": "RepDB",
+      "measuredSampleLabel": "2 static WebPs",
+      "selfHostingAndOffline": "Yes: free tier permits commercial in-app use and self-hosting with mandatory attribution link (no dataset redistribution or AI restyling); paid bundles remove attribution and permit CDN/offline bundling",
+      "selfHostingQuote": "Free for personal and commercial use inside applications ... No redistribution as a dataset.",
+      "selfHostingSourceUrl": "https://raw.githubusercontent.com/RepDB/exercise-dataset/main/LICENSE-DATA.md",
+      "tokenExpiry": "None (static repository and one-time downloadable bundles)",
+      "tokenExpirySourceUrl": "https://repdb.co/pricing",
+      "apiKeyRequired": "No (static JSON/SQLite bundles; not a hosted API)",
+      "mcpSupport": "None documented (paid Standard bundle includes precomputed AI embeddings)",
+      "pricingModel": "Free tier (708 exercises, 512px stills, attribution required); one-time commercial packs: Stills $299 (+$59 female), Standard $499 (+$99 female), Custom from $999 for white-label",
+      "pricingSourceUrl": "https://repdb.co/pricing"
+    },
+    {
+      "id": "wger",
+      "name": "wger",
+      "category": "Open-Source Fitness Platform & Public REST API",
+      "homepage": "https://wger.de/en/software/api",
+      "exerciseCount": {
+        "liveCountKey": "wger",
+        "documented": "Community-maintained catalog (live exercise, image, and video counts verified from /api/v2/ on every run)",
+        "sourceUrl": "https://wger.de/api/v2/"
+      },
+      "mediaFormat": "Mixed community-contributed static PNG/JPG/SVG images and H.264 MP4 videos (coverage varies by exercise)",
+      "measuredSampleKey": null,
+      "sampleSizeFallback": "Public community assets (no API key required); size and format vary widely per exercise",
+      "selfHostingAndOffline": "Yes, subject to AGPL-3.0 (server software) and per-asset Creative Commons / ODbL licenses (CC-BY-SA 3, CC-BY 4, CC-BY-SA 4, CC0, ODbL); commercial apps must check attribution and share-alike terms per file",
+      "selfHostingQuote": "Each exercise image and video carries its own license field referencing /api/v2/license/ (CC-BY-SA 3, CC-BY 4, CC-BY-SA 4, CC0, ODbL).",
+      "selfHostingSourceUrl": "https://wger.de/api/v2/license/?format=json",
+      "tokenExpiry": "None (direct public media URLs and self-hostable backend)",
+      "tokenExpirySourceUrl": "https://wger.de/api/v2/",
+      "apiKeyRequired": "No key required for read-only public exercise catalog endpoints on wger.de/api/v2/",
+      "mcpSupport": "No first-party MCP server (third-party community MCP wrappers exist)",
+      "pricingModel": "Free and open source (AGPL-3.0 code; per-asset Creative Commons / ODbL media licenses)",
+      "pricingSourceUrl": "https://github.com/wger-project/wger"
+    },
+    {
+      "id": "workoutx",
+      "name": "WorkoutX API",
+      "category": "Commercial Hosted REST API",
+      "homepage": "https://workoutxapp.com/docs.html",
+      "exerciseCount": {
+        "liveCountKey": null,
+        "documented": "1,900+ exercises (1,917 movements) delivered as 2,700+ clips (2,764) in 7 languages",
+        "sourceUrl": "https://workoutxapp.com/llms-full.txt"
+      },
+      "mediaFormat": "v2: 600x720 looping 3D H.264 MP4 (30 fps, documented 100 to 300 KB typical) + JPEG poster, male and female models (Free plan serves watermarked 300x360); v1 serves GIFs",
+      "measuredSampleKey": null,
+      "sampleSizeFallback": "API key required (media streams gated)",
+      "selfHostingAndOffline": "No: streaming only (\"Downloading the files or serving them from your own servers or CDN is not permitted on any plan.\")",
+      "selfHostingQuote": "Downloading the files or serving them from your own servers or CDN is not permitted on any plan.",
+      "selfHostingSourceUrl": "https://workoutxapp.com/llms-full.txt",
+      "tokenExpiry": "Signed media links expire 24 to 25 hours after issue (refresh via GET /v2/exercises/{id}/media)",
+      "tokenExpirySourceUrl": "https://workoutxapp.com/llms-full.txt",
+      "apiKeyRequired": "Yes (X-WorkoutX-Key header, wx_ prefix; free key requires signup, no credit card)",
+      "mcpSupport": "First-party hosted Streamable HTTP MCP at https://api.workoutxapp.com/mcp (25 tools; discovery is keyless, tool calls require X-WorkoutX-Key)",
+      "pricingModel": "Monthly subscription (2 months free yearly): Free $0 (500 lifetime req, watermarked 300x360), Starter $19/mo (5K req, 25K views, 1,000 exercises/30d), Growth $39/mo (25K req, 150K views), Scale $79/mo (100K req, 600K views), Enterprise custom",
+      "pricingSourceUrl": "https://workoutxapp.com/llms-full.txt"
+    },
+    {
+      "id": "ymove",
+      "name": "YMove Exercise API",
+      "category": "Commercial Hosted REST API",
+      "homepage": "https://ymove.app/exercise-api",
+      "exerciseCount": {
+        "liveCountKey": null,
+        "documented": "2,200+ exercises with 2,600+ filmed HD videos (male and female trainers)",
+        "sourceUrl": "https://ymove.app/exercise-api"
+      },
+      "mediaFormat": "Filmed HD video via MP4 and adaptive HLS streaming (studio white and gym backgrounds) plus static JPG thumbnails",
+      "measuredSampleKey": null,
+      "sampleSizeFallback": "API key required (media streams gated)",
+      "selfHostingAndOffline": "No self-hosting on standard API plans (\"Self-hosting is a separate license\"). On-device offline caching allowed on Scale ($79/mo) and above while subscription is active",
+      "selfHostingQuote": "Host the video files on your own servers. Self-hosting is a separate license.",
+      "selfHostingSourceUrl": "https://ymove.app/exercise-api/license",
+      "tokenExpiry": "Pre-signed MP4 and HLS URLs expire after 48 hours; thumbnail URLs are static and do not expire",
+      "tokenExpirySourceUrl": "https://exercise-api.ymove.app/api/v2/openapi.json",
+      "apiKeyRequired": "Yes (X-API-Key header; free trial key after signup)",
+      "mcpSupport": "First-party hosted remote MCP at https://exercise-api.ymove.app/mcp (requires X-API-Key; live verified HTTP 401 without key) and local stdio package (npx ymove-exercise-mcp)",
+      "pricingModel": "Monthly subscription: Starter $19/mo (10K video min, watermarked), Pro $29/mo (25K min, clean), Scale $79/mo (50K min, offline cache, 1 brand), Growth $149/mo (75K min, 10 brands), Enterprise $349/mo (fair-use unlimited, 25 brands); extra brands $15/mo",
+      "pricingSourceUrl": "https://ymove.app/exercise-api"
+    }
+  ]
+}

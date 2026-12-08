@@ -1,0 +1,19 @@
+{
+  "name": "exercise-api-benchmark",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Reproducible live benchmark comparing exercise APIs and open datasets on endpoint availability, media codec and byte size, self-hosting rights, token expiry, MCP support, and pricing.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/movekit-dev/exercise-api-benchmark.git"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "benchmark": "node scripts/run-benchmark.mjs",
+    "benchmark:check": "node scripts/run-benchmark.mjs --dry-run"
+  }
+}

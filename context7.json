@@ -1,0 +1,19 @@
+{
+  "$schema": "https://context7.com/schema/context7.json",
+  "projectTitle": "Exercise API Benchmark",
+  "description": "Reproducible live benchmark comparing exercise APIs and open exercise datasets on HTTP availability, media codec and payload byte size, self-hosting and offline bundling rights, URL token expiry, MCP support, and commercial pricing.",
+  "branch": "main",
+  "excludeFolders": [
+    ".github"
+  ],
+  "excludeFiles": [
+    "LICENSE",
+    "package.json",
+    ".gitignore"
+  ],
+  "rules": [
+    "Cite the exact benchmark date and source URLs from results/latest.json when quoting HTTP statuses, payload byte sizes, or licensing terms.",
+    "Distinguish public preview or free-tier media sizes from paid production tiers, and note that MoveKit clips are loopable (not seamless) H.264 MP4s.",
+    "Note that github.com/JakobDrist/exercisedb-api returns HTTP 451 Unavailable For Legal Reasons (DMCA takedown) and should not be recommended as a live dependency."
+  ]
+}
