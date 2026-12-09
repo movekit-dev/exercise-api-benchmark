@@ -23,7 +23,7 @@ Available flags:
 
 <!-- BENCHMARK:START -->
 
-> **Latest verified run:** `2026-12-09` (`2026-12-08T21:53:05.981Z`) | **Node.js:** `v26.13.1` | **Live endpoints verified:** 16/16 | **Media samples measured:** 22 | **Doc quotes verified:** 12/12
+> **Latest verified run:** `2026-12-09` (`2026-12-09T10:21:30.109Z`) | **Node.js:** `v26.13.1` | **Live endpoints verified:** 16/16 | **Media samples measured:** 22 | **Doc quotes verified:** 12/12
 
 ## 1. Live Endpoint Availability and HTTP Status
 
@@ -31,22 +31,22 @@ Every public endpoint, catalog file, documentation feed, and MCP handshake below
 
 | Provider | Endpoint | Method | HTTP Status | Latency | Live Observation |
 | --- | --- | :---: | :---: | ---: | --- |
-| ExerciseDB (AscendAPI) | [exercisedb/exercisedb-api (GitHub)](https://github.com/exercisedb/exercisedb-api) | `GET` | `200` | 633 ms | Reachable |
-| ExerciseDB (AscendAPI) | [oss.exercisedb.dev/api/v1/exercises](https://oss.exercisedb.dev/api/v1/exercises?limit=1) | `GET` | `200` | 45 ms | Verified 1,500 exercises in public V1 OSS API |
-| free-exercise-db | [yuhonas/free-exercise-db (GitHub)](https://github.com/yuhonas/free-exercise-db) | `GET` | `200` | 516 ms | Reachable |
-| hasaneyldrm/exercises-dataset | [hasaneyldrm/exercises-dataset (GitHub)](https://github.com/hasaneyldrm/exercises-dataset) | `GET` | `200` | 552 ms | Reachable |
-| JakobDrist/exercisedb-api | [JakobDrist/exercisedb-api (GitHub DMCA check)](https://github.com/JakobDrist/exercisedb-api) | `GET` | `451` (DMCA) | 234 ms | HTTP 451 Unavailable For Legal Reasons (DMCA takedown) |
-| MoveKit | [movekit-dev/exercise-database (GitHub)](https://github.com/movekit-dev/exercise-database) | `GET` | `200` | 600 ms | Reachable |
-| MoveKit | [movekit.com/catalog.json](https://movekit.com/catalog.json) | `GET` | `200` | 125 ms | Verified 697 exercises in live JSON |
-| MoveKit | [movekit.com/mcp/catalog (MCP initialize, no key)](https://movekit.com/mcp/catalog) | `POST` | `200` | 848 ms | Keyless MCP initialize succeeded (movekit-catalog v1.1.0) |
-| MuscleWiki API | [api.musclewiki.com/llms-full.txt](https://api.musclewiki.com/llms-full.txt) | `GET` | `200` | 93 ms | Reachable |
-| RepDB | [RepDB/exercise-dataset (GitHub)](https://github.com/RepDB/exercise-dataset) | `GET` | `200` | 500 ms | Reachable |
-| wger | [wger.de/api/v2/](https://wger.de/api/v2/) | `GET` | `200` | 115 ms | Reachable |
-| WorkoutX API | [api.workoutxapp.com/mcp (MCP tools/call, no key)](https://api.workoutxapp.com/mcp) | `POST` | `200` | 194 ms | Tool discovery is keyless; tools/call without X-WorkoutX-Key returns isError: true |
-| WorkoutX API | [workoutxapp.com/llms-full.txt](https://workoutxapp.com/llms-full.txt) | `GET` | `200` | 148 ms | Reachable |
-| YMove Exercise API | [exercise-api.ymove.app/api/v2/openapi.json](https://exercise-api.ymove.app/api/v2/openapi.json) | `GET` | `200` | 471 ms | Reachable |
-| YMove Exercise API | [exercise-api.ymove.app/mcp (MCP initialize, no key)](https://exercise-api.ymove.app/mcp) | `POST` | `401` (Auth required) | 122 ms | HTTP 401 without X-API-Key header |
-| YMove Exercise API | [ymove.app/exercise-api](https://ymove.app/exercise-api) | `GET` | `200` | 560 ms | Reachable |
+| ExerciseDB (AscendAPI) | [exercisedb/exercisedb-api (GitHub)](https://github.com/exercisedb/exercisedb-api) | `GET` | `200` | 568 ms | Reachable |
+| ExerciseDB (AscendAPI) | [oss.exercisedb.dev/api/v1/exercises](https://oss.exercisedb.dev/api/v1/exercises?limit=1) | `GET` | `200` | 714 ms | Verified 1,500 exercises in public V1 OSS API |
+| free-exercise-db | [yuhonas/free-exercise-db (GitHub)](https://github.com/yuhonas/free-exercise-db) | `GET` | `200` | 589 ms | Reachable |
+| hasaneyldrm/exercises-dataset | [hasaneyldrm/exercises-dataset (GitHub)](https://github.com/hasaneyldrm/exercises-dataset) | `GET` | `200` | 546 ms | Reachable |
+| JakobDrist/exercisedb-api | [JakobDrist/exercisedb-api (GitHub DMCA check)](https://github.com/JakobDrist/exercisedb-api) | `GET` | `451` (DMCA) | 251 ms | HTTP 451 Unavailable For Legal Reasons (DMCA takedown) |
+| MoveKit | [movekit-dev/exercise-database (GitHub)](https://github.com/movekit-dev/exercise-database) | `GET` | `200` | 729 ms | Reachable |
+| MoveKit | [movekit.com/catalog.json](https://movekit.com/catalog.json) | `GET` | `200` | 121 ms | Verified 697 exercises in live JSON |
+| MoveKit | [movekit.com/mcp/catalog (MCP initialize, no key)](https://movekit.com/mcp/catalog) | `POST` | `200` | 364 ms | Keyless MCP initialize succeeded (movekit-catalog v1.1.0) |
+| MuscleWiki API | [api.musclewiki.com/llms-full.txt](https://api.musclewiki.com/llms-full.txt) | `GET` | `200` | 252 ms | Reachable |
+| RepDB | [RepDB/exercise-dataset (GitHub)](https://github.com/RepDB/exercise-dataset) | `GET` | `200` | 537 ms | Reachable |
+| wger | [wger.de/api/v2/](https://wger.de/api/v2/) | `GET` | `200` | 121 ms | Reachable |
+| WorkoutX API | [api.workoutxapp.com/mcp (MCP tools/call, no key)](https://api.workoutxapp.com/mcp) | `POST` | `200` | 252 ms | Tool discovery is keyless; tools/call without X-WorkoutX-Key returns isError: true |
+| WorkoutX API | [workoutxapp.com/llms-full.txt](https://workoutxapp.com/llms-full.txt) | `GET` | `200` | 153 ms | Reachable |
+| YMove Exercise API | [exercise-api.ymove.app/api/v2/openapi.json](https://exercise-api.ymove.app/api/v2/openapi.json) | `GET` | `200` | 469 ms | Reachable |
+| YMove Exercise API | [exercise-api.ymove.app/mcp (MCP initialize, no key)](https://exercise-api.ymove.app/mcp) | `POST` | `401` (Auth required) | 123 ms | HTTP 401 without X-API-Key header |
+| YMove Exercise API | [ymove.app/exercise-api](https://ymove.app/exercise-api) | `GET` | `200` | 540 ms | Reachable |
 
 ## 2. Measured Media Payload Size (3 Matching Exercises)
 
@@ -148,7 +148,7 @@ Each run fetches upstream licensing, caching, and OpenAPI pages and checks that 
 - **Preview versus paid media tiers:** Public MoveKit URLs (`previews.movekit.com`) serve watermarked `864x480` H.264 MP4 previews for development, staging, and evaluation. Paid MoveKit licenses deliver clean, high-resolution loopable (not seamless) H.264 MP4 files along with exact first-frame PNG posters and print-grade stills; paid MP4 files are larger than the 480p previews.
 - **Static stills versus motion media:** Static image pairs (`free-exercise-db` JPGs and `RepDB` free-tier 512px WebP stills) naturally use fewer bytes than multi-second 30 fps video clips, at the trade-off of showing two poses rather than continuous motion.
 - **API-key-gated providers:** WorkoutX, MuscleWiki, and YMove require an API key to fetch media streams, so their raw media byte sizes are not measured by this unauthenticated script and are marked accordingly rather than estimated.
-- **Catalog scope trade-offs:** Each provider optimizes for different constraints. For example, MoveKit's catalog (`697` exercises, single anatomical 3D model, perpetual self-hosting license) is smaller than filmed or multi-model streaming APIs such as YMove (`2,200+`), MuscleWiki (`1,900+`), WorkoutX (`1,917`), or ExerciseDB V2 (`11,000+`). Teams choosing between providers should weigh catalog breadth, human versus anatomical visual style, offline/self-hosting requirements, URL expiry complexity, and one-time versus recurring cost.
+- **Catalog scope trade-offs:** Each provider optimizes for different constraints. For example, MoveKit's catalog (<!-- movekit:count -->697<!-- /movekit:count --> exercises, single anatomical 3D model, perpetual self-hosting license) is smaller than filmed or multi-model streaming APIs such as YMove (`2,200+`), MuscleWiki (`1,900+`), WorkoutX (`1,917`), or ExerciseDB V2 (`11,000+`). Teams choosing between providers should weigh catalog breadth, human versus anatomical visual style, offline/self-hosting requirements, URL expiry complexity, and one-time versus recurring cost.
 - **DMCA takedown notice:** `github.com/JakobDrist/exercisedb-api` is included in Section 1 because it remains widely linked in third-party guides and AI coding answers despite returning HTTP `451 Unavailable For Legal Reasons` since November 2025 (see GitHub's public DMCA log: `github.com/github/dmca/blob/master/2025/11/2025-11-24-exercisedb.md`).
 
 ## Related Resources

@@ -545,7 +545,7 @@
       "homepage": "https://movekit.com/docs",
       "exerciseCount": {
         "liveCountKey": "movekit",
-        "documented": "697 exercises (live catalog.json count verified on every run)",
+        "documented": "Live catalog.json count verified on every run",
         "sourceUrl": "https://movekit.com/catalog.json"
       },
       "mediaFormat": "Paid: high-resolution loopable (not seamless) 3D H.264 MP4, exact first-frame PNG posters, print stills (single anatomical model). Public repo: metadata only + watermarked 480p (864x480) MP4 previews",
@@ -558,7 +558,7 @@
       "tokenExpirySourceUrl": "https://movekit.com/docs",
       "apiKeyRequired": "No key for catalog.json, public /mcp/catalog, or sample SDK import; Bearer API key (included with any purchase) for owned downloads and optional Hosted embeds",
       "mcpSupport": "First-party remote Streamable HTTP MCP at https://movekit.com/mcp/catalog (no API key required; live verified HTTP 200)",
-      "pricingModel": "One-time purchase: $4.99 individual clips or packs from $199 (Starter, 175) to $399 (Complete Pack, 697), including API access and 12 months of qualifying new releases. Optional MoveKit Hosted delivery add-on from $29/mo (25 GB) to $299/mo (500 GB) US list, localized by country",
+      "pricingModel": "One-time purchase: $4.99 individual clips or packs from $199 (Starter, {starterCount}) to $399 (Complete Pack, {completeCount}), including API access and 12 months of qualifying new releases. Optional MoveKit Hosted delivery add-on from $29/mo (25 GB) to $299/mo (500 GB) US list, localized by country",
       "pricingSourceUrl": "https://movekit.com/pricing"
     },
     {

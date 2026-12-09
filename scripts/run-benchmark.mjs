@@ -470,10 +470,30 @@ async function fetchLiveCatalogCounts() {
     {
       key: "movekit",
       url: "https://movekit.com/catalog.json",
-      extract: (json) => ({
-        exercises: typeof json.count === "number" ? json.count : json.exercises.length,
-        sourceUrl: "https://movekit.com/catalog.json",
-      }),
+      extract: (json) => {
+        const exercises = Array.isArray(json.exercises) ? json.exercises : [];
+        const total = typeof json.count === "number" ? json.count : exercises.length;
+        const packCounts = new Map();
+        for (const ex of exercises) {
+          for (const pack of ex.packs || []) {
+            packCounts.set(pack, (packCounts.get(pack) || 0) + 1);
+          }
+        }
+        const starter = packCounts.get("Starter Pack") || 0;
+        const home = packCounts.get("Home Pack") || 0;
+        const gym = packCounts.get("Gym Pack") || 0;
+        const complete = packCounts.get("Complete Pack") || total;
+        if (!starter || !home || !gym || !complete) {
+          throw new Error(
+            `Unexpected MoveKit pack counts in catalog.json: starter=${starter}, home=${home}, gym=${gym}, complete=${complete}`
+          );
+        }
+        return {
+          exercises: total,
+          packs: { starter, home, gym, complete },
+          sourceUrl: "https://movekit.com/catalog.json",
+        };
+      },
     },
     {
       key: "freeExerciseDb",
@@ -728,8 +748,20 @@ function buildProviderMatrixRows(providers, liveCounts, mediaSummary) {
       ? `${mediaHit.avgKb.toFixed(1)} KB avg (${mediaHit.resolution}, ${p.measuredSampleLabel || mediaHit.motion})`
       : p.sampleSizeFallback || "API key required (media streams gated)";
 
+    let pricingModel = p.pricingModel;
+    if (p.id === "movekit" && liveCounts.movekit) {
+      const mk = liveCounts.movekit;
+      pricingModel = pricingModel
+        .replace(/\{exerciseCount\}/g, formatNumber(mk.exercises))
+        .replace(/\{starterCount\}/g, formatNumber(mk.packs?.starter))
+        .replace(/\{homeCount\}/g, formatNumber(mk.packs?.home))
+        .replace(/\{gymCount\}/g, formatNumber(mk.packs?.gym))
+        .replace(/\{completeCount\}/g, formatNumber(mk.packs?.complete));
+    }
+
     return {
       ...p,
+      pricingModel: sanitizeDashes(pricingModel),
       resolvedExerciseCount: sanitizeDashes(countText),
       resolvedSampleSize: sanitizeDashes(sampleSizeText),
     };
@@ -869,7 +901,7 @@ function renderBenchmarkMarkdown(report) {
   return sanitizeDashes(lines.join("\n"));
 }
 
-function updateReadme(renderedMarkdown) {
+function updateReadme(renderedMarkdown, report) {
   const startMarker = "<!-- BENCHMARK:START -->";
   const endMarker = "<!-- BENCHMARK:END -->";
   const readme = fs.readFileSync(README_PATH, "utf8");
@@ -880,12 +912,19 @@ function updateReadme(renderedMarkdown) {
       `README.md is missing ${startMarker} / ${endMarker} markers.`
     );
   }
-  const updated =
+  let updated =
     readme.slice(0, startIdx + startMarker.length) +
     "\n\n" +
     renderedMarkdown +
     "\n\n" +
     readme.slice(endIdx);
+  if (report?.liveCatalogCounts?.movekit?.exercises != null) {
+    const mkCount = formatNumber(report.liveCatalogCounts.movekit.exercises);
+    updated = updated.replace(
+      /(<!-- movekit:count -->)[\s\S]*?(<!-- \/movekit:count -->)/g,
+      `$1${mkCount}$2`
+    );
+  }
   fs.writeFileSync(README_PATH, updated, "utf8");
 }
 
@@ -962,7 +1001,7 @@ async function main() {
 
     if (!opts.noReadme) {
       const md = renderBenchmarkMarkdown(report);
-      updateReadme(md);
+      updateReadme(md, report);
       console.log("Updated README.md with latest benchmark tables.");
     }
   } else {
