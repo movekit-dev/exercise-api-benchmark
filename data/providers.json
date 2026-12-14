@@ -554,11 +554,11 @@
       "selfHostingAndOffline": "Yes on paid license: perpetual commercial use, offline playback, and self-hosting on buyer storage or CDN. Public metadata repo is CC BY 4.0; watermarked previews are dev/staging/evaluation only",
       "selfHostingQuote": "delivering the files to end users' browsers and devices for playback or display within those products, also offline, from the Licensee's own app or site or from storage or a delivery network the Licensee controls",
       "selfHostingSourceUrl": "https://movekit.com/license",
-      "tokenExpiry": "None for downloaded/self-hosted paid files; pack archive download signed URLs expire in 3,600 seconds; optional Hosted URLs stay active while subscribed",
+      "tokenExpiry": "None for downloaded/self-hosted paid files; pack archive download signed URLs expire in 3,600 seconds",
       "tokenExpirySourceUrl": "https://movekit.com/docs",
-      "apiKeyRequired": "No key for catalog.json, public /mcp/catalog, or sample SDK import; Bearer API key (included with any purchase) for owned downloads and optional Hosted embeds",
+      "apiKeyRequired": "No key for catalog.json, public /mcp/catalog, or sample SDK import; Bearer API key (included with any purchase) for owned downloads",
       "mcpSupport": "First-party remote Streamable HTTP MCP at https://movekit.com/mcp/catalog (no API key required; live verified HTTP 200)",
-      "pricingModel": "One-time purchase: $4.99 individual clips or packs from $199 (Starter, {starterCount}) to $399 (Complete Pack, {completeCount}), including API access and 12 months of qualifying new releases. Optional MoveKit Hosted delivery add-on from $29/mo (25 GB) to $299/mo (500 GB) US list, localized by country",
+      "pricingModel": "One-time purchase: $4.99 individual clips or packs from $199 (Starter, {starterCount}) to $399 (Complete Pack, {completeCount}), including API access and 12 months of qualifying new releases",
       "pricingSourceUrl": "https://movekit.com/pricing"
     },
     {
