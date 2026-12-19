@@ -548,7 +548,7 @@
         "documented": "Live catalog.json count verified on every run",
         "sourceUrl": "https://movekit.com/catalog.json"
       },
-      "mediaFormat": "Paid: high-resolution loopable (not seamless) 3D H.264 MP4, exact first-frame PNG posters, print stills (single anatomical model). Public repo: metadata only + watermarked 480p (864x480) MP4 previews",
+      "mediaFormat": "Paid: high-resolution loopable (not seamless) 3D H.264 MP4, exact first-frame PNG posters, print stills (single anatomical model). Public repo: metadata only + watermarked 480p MP4 previews",
       "measuredSampleKey": "MoveKit",
       "measuredSampleLabel": "480p MP4 preview",
       "selfHostingAndOffline": "Yes on paid license: perpetual commercial use, offline playback, and self-hosting on buyer storage or CDN. Public metadata repo is CC BY 4.0; watermarked previews are dev/staging/evaluation only",
