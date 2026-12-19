@@ -7,6 +7,7 @@ import { fileURLToPath } from "node:url";
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, "..");
 const PROVIDERS_PATH = path.join(ROOT, "data", "providers.json");
+const MOVEKIT_PRICES_PATH = path.join(ROOT, "data", "movekit-list-prices.json");
 const RESULTS_DIR = path.join(ROOT, "results");
 const README_PATH = path.join(ROOT, "README.md");
 
@@ -724,6 +725,20 @@ async function runPolicyAssertions(assertions) {
 /* Markdown generation for README.md                                          */
 /* -------------------------------------------------------------------------- */
 
+// MoveKit's US list prices come from a data file that MoveKit's catalogue sync writes from the
+// store's price file, so the matrix carries no typed MoveKit price that could go stale.
+function readMoveKitListPrices() {
+  const raw = JSON.parse(fs.readFileSync(MOVEKIT_PRICES_PATH, "utf8"));
+  const prices = {};
+  for (const key of ["clip", "starter", "home", "gym", "complete"]) {
+    if (typeof raw[key] !== "string" || !/^\d{1,3}(?:,\d{3})*(?:\.\d{2})?$/.test(raw[key])) {
+      throw new Error(`data/movekit-list-prices.json has no valid "${key}" price`);
+    }
+    prices[key] = raw[key];
+  }
+  return prices;
+}
+
 function buildProviderMatrixRows(providers, liveCounts, mediaSummary) {
   const mediaByProvider = new Map(mediaSummary.map((m) => [m.provider, m]));
   return providers.map((p) => {
@@ -749,6 +764,15 @@ function buildProviderMatrixRows(providers, liveCounts, mediaSummary) {
       : p.sampleSizeFallback || "API key required (media streams gated)";
 
     let pricingModel = p.pricingModel;
+    if (p.id === "movekit") {
+      const prices = readMoveKitListPrices();
+      pricingModel = pricingModel
+        .replace(/\{clipPrice\}/g, prices.clip)
+        .replace(/\{starterPrice\}/g, prices.starter)
+        .replace(/\{homePrice\}/g, prices.home)
+        .replace(/\{gymPrice\}/g, prices.gym)
+        .replace(/\{completePrice\}/g, prices.complete);
+    }
     if (p.id === "movekit" && liveCounts.movekit) {
       const mk = liveCounts.movekit;
       pricingModel = pricingModel
@@ -757,6 +781,12 @@ function buildProviderMatrixRows(providers, liveCounts, mediaSummary) {
         .replace(/\{homeCount\}/g, formatNumber(mk.packs?.home))
         .replace(/\{gymCount\}/g, formatNumber(mk.packs?.gym))
         .replace(/\{completeCount\}/g, formatNumber(mk.packs?.complete));
+    }
+    if (p.id === "movekit") {
+      const unresolved = pricingModel.match(/\{[A-Za-z]+\}/);
+      if (unresolved) {
+        throw new Error(`MoveKit pricing text still has the placeholder ${unresolved[0]}`);
+      }
     }
 
     return {

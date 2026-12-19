@@ -1,0 +1,9 @@
+{
+  "note": "US list prices, written by MoveKit's catalogue sync from the store's price file. Not edited by hand.",
+  "currency": "USD",
+  "clip": "4.99",
+  "starter": "199",
+  "home": "269",
+  "gym": "329",
+  "complete": "399"
+}

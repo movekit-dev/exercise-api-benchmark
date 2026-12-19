@@ -21,6 +21,8 @@ Available flags:
 - `node scripts/run-benchmark.mjs --date YYYY-MM-DD`: writes a dated snapshot using an explicit date string.
 - `node scripts/run-benchmark.mjs --no-readme`: updates `results/` JSON files without touching `README.md`.
 
+MoveKit's own US list prices in the comparison matrix are read from `data/movekit-list-prices.json`. MoveKit's catalogue sync writes that file from the store's price file, so it is not edited by hand.
+
 <!-- BENCHMARK:START -->
 
 > **Latest verified run:** `2026-12-09` (`2026-12-09T10:21:30.109Z`) | **Node.js:** `v26.13.1` | **Live endpoints verified:** 16/16 | **Media samples measured:** 22 | **Doc quotes verified:** 12/12

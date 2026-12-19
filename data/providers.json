@@ -394,7 +394,7 @@
       "id": "free-exercise-db-public-domain",
       "provider": "free-exercise-db",
       "claim": "Unlicense public domain dedication",
-      "url": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/LICENSE.md",
+      "url": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/LICENSE",
       "needle": "released into the public domain"
     },
     {
@@ -507,13 +507,13 @@
       "measuredSampleLabel": "2 static JPGs",
       "selfHostingAndOffline": "Yes: full self-hosting, offline bundling, modification, and commercial use permitted under Unlicense (public domain)",
       "selfHostingQuote": "This is free and unencumbered software released into the public domain.",
-      "selfHostingSourceUrl": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/LICENSE.md",
+      "selfHostingSourceUrl": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/LICENSE",
       "tokenExpiry": "None (static files in GitHub repo)",
       "tokenExpirySourceUrl": "https://github.com/yuhonas/free-exercise-db",
       "apiKeyRequired": "No (static JSON and JPG files; no hosted API)",
       "mcpSupport": "None (static repository)",
       "pricingModel": "Free (Unlicense, public domain, no attribution required)",
-      "pricingSourceUrl": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/LICENSE.md"
+      "pricingSourceUrl": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/LICENSE"
     },
     {
       "id": "hasaneyldrm",
@@ -558,7 +558,7 @@
       "tokenExpirySourceUrl": "https://movekit.com/docs",
       "apiKeyRequired": "No key for catalog.json, public /mcp/catalog, or sample SDK import; Bearer API key (included with any purchase) for owned downloads",
       "mcpSupport": "First-party remote Streamable HTTP MCP at https://movekit.com/mcp/catalog (no API key required; live verified HTTP 200)",
-      "pricingModel": "One-time purchase: $4.99 individual clips or packs from $199 (Starter, {starterCount}) to $399 (Complete Pack, {completeCount}), including API access and 12 months of qualifying new releases",
+      "pricingModel": "One-time purchase: ${clipPrice} individual clips or packs from ${starterPrice} (Starter, {starterCount}) to ${completePrice} (Complete Pack, {completeCount}), including API access and 12 months of qualifying new releases",
       "pricingSourceUrl": "https://movekit.com/pricing"
     },
     {
