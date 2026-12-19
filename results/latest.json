@@ -1,10 +1,10 @@
 {
   "schemaVersion": "1.0.0",
-  "date": "2026-12-09",
-  "generatedAtUtc": "2026-12-09T10:21:30.109Z",
+  "date": "2026-12-19",
+  "generatedAtUtc": "2026-12-19T16:26:07.744Z",
   "maintainerDisclosure": "Maintained by MoveKit (https://movekit.com). Providers are ordered alphabetically with no editorial ranking. Every HTTP status, public catalog count, media byte size, dimension, and documentation assertion is verified live by running `node scripts/run-benchmark.mjs`.",
   "runtime": {
-    "nodeVersion": "v26.13.1",
+    "nodeVersion": "v26.15.0",
     "platform": "linux"
   },
   "summary": {
@@ -26,10 +26,10 @@
       "httpStatus": 200,
       "expectedStatus": 200,
       "ok": true,
-      "latencyMs": 729,
+      "latencyMs": 179,
       "contentType": "text/html",
       "liveNote": "Reachable",
-      "checkedAtUtc": "2026-12-09T10:21:30.110Z"
+      "checkedAtUtc": "2026-12-19T16:26:07.745Z"
     },
     {
       "id": "movekit-catalog",
@@ -41,10 +41,10 @@
       "httpStatus": 200,
       "expectedStatus": 200,
       "ok": true,
-      "latencyMs": 121,
+      "latencyMs": 135,
       "contentType": "application/json",
       "liveNote": "Verified 697 exercises in live JSON",
-      "checkedAtUtc": "2026-12-09T10:21:30.899Z"
+      "checkedAtUtc": "2026-12-19T16:26:07.961Z"
     },
     {
       "id": "movekit-mcp",
@@ -56,10 +56,10 @@
       "httpStatus": 200,
       "expectedStatus": 200,
       "ok": true,
-      "latencyMs": 364,
+      "latencyMs": 270,
       "contentType": "application/json",
       "liveNote": "Keyless MCP initialize succeeded (movekit-catalog v1.1.0)",
-      "checkedAtUtc": "2026-12-09T10:21:31.033Z"
+      "checkedAtUtc": "2026-12-19T16:26:08.151Z"
     },
     {
       "id": "free-exercise-db-repo",
@@ -71,10 +71,10 @@
       "httpStatus": 200,
       "expectedStatus": 200,
       "ok": true,
-      "latencyMs": 589,
+      "latencyMs": 33,
       "contentType": "text/html",
       "liveNote": "Reachable",
-      "checkedAtUtc": "2026-12-09T10:21:31.398Z"
+      "checkedAtUtc": "2026-12-19T16:26:08.421Z"
     },
     {
       "id": "hasaneyldrm-repo",
@@ -86,10 +86,10 @@
       "httpStatus": 200,
       "expectedStatus": 200,
       "ok": true,
-      "latencyMs": 546,
+      "latencyMs": 35,
       "contentType": "text/html",
       "liveNote": "Reachable",
-      "checkedAtUtc": "2026-12-09T10:21:31.990Z"
+      "checkedAtUtc": "2026-12-19T16:26:08.455Z"
     },
     {
       "id": "repdb-repo",
@@ -101,10 +101,10 @@
       "httpStatus": 200,
       "expectedStatus": 200,
       "ok": true,
-      "latencyMs": 537,
+      "latencyMs": 36,
       "contentType": "text/html",
       "liveNote": "Reachable",
-      "checkedAtUtc": "2026-12-09T10:21:32.540Z"
+      "checkedAtUtc": "2026-12-19T16:26:08.496Z"
     },
     {
       "id": "wger-api",
@@ -116,10 +116,10 @@
       "httpStatus": 200,
       "expectedStatus": 200,
       "ok": true,
-      "latencyMs": 121,
+      "latencyMs": 130,
       "contentType": "application/json",
       "liveNote": "Reachable",
-      "checkedAtUtc": "2026-12-09T10:21:33.078Z"
+      "checkedAtUtc": "2026-12-19T16:26:08.556Z"
     },
     {
       "id": "exercisedb-repo",
@@ -131,10 +131,10 @@
       "httpStatus": 200,
       "expectedStatus": 200,
       "ok": true,
-      "latencyMs": 568,
+      "latencyMs": 44,
       "contentType": "text/html",
       "liveNote": "Reachable",
-      "checkedAtUtc": "2026-12-09T10:21:33.201Z"
+      "checkedAtUtc": "2026-12-19T16:26:08.687Z"
     },
     {
       "id": "exercisedb-oss-api",
@@ -146,10 +146,10 @@
       "httpStatus": 200,
       "expectedStatus": 200,
       "ok": true,
-      "latencyMs": 714,
+      "latencyMs": 74,
       "contentType": "application/json",
       "liveNote": "Verified 1,500 exercises in public V1 OSS API",
-      "checkedAtUtc": "2026-12-09T10:21:33.784Z"
+      "checkedAtUtc": "2026-12-19T16:26:08.733Z"
     },
     {
       "id": "jakobdrist-dmca",
@@ -161,10 +161,10 @@
       "httpStatus": 451,
       "expectedStatus": 451,
       "ok": true,
-      "latencyMs": 251,
+      "latencyMs": 35,
       "contentType": "text/html",
       "liveNote": "HTTP 451 Unavailable For Legal Reasons (DMCA takedown)",
-      "checkedAtUtc": "2026-12-09T10:21:34.499Z"
+      "checkedAtUtc": "2026-12-19T16:26:08.808Z"
     },
     {
       "id": "workoutx-llms",
@@ -176,10 +176,10 @@
       "httpStatus": 200,
       "expectedStatus": 200,
       "ok": true,
-      "latencyMs": 153,
+      "latencyMs": 269,
       "contentType": "text/plain",
       "liveNote": "Reachable",
-      "checkedAtUtc": "2026-12-09T10:21:34.751Z"
+      "checkedAtUtc": "2026-12-19T16:26:08.848Z"
     },
     {
       "id": "workoutx-mcp",
@@ -191,10 +191,10 @@
       "httpStatus": 200,
       "expectedStatus": 200,
       "ok": true,
-      "latencyMs": 252,
+      "latencyMs": 210,
       "contentType": "application/json",
       "liveNote": "Tool discovery is keyless; tools/call without X-WorkoutX-Key returns isError: true",
-      "checkedAtUtc": "2026-12-09T10:21:34.910Z"
+      "checkedAtUtc": "2026-12-19T16:26:09.121Z"
     },
     {
       "id": "musclewiki-llms",
@@ -206,10 +206,10 @@
       "httpStatus": 200,
       "expectedStatus": 200,
       "ok": true,
-      "latencyMs": 252,
+      "latencyMs": 251,
       "contentType": "text/plain",
       "liveNote": "Reachable",
-      "checkedAtUtc": "2026-12-09T10:21:35.163Z"
+      "checkedAtUtc": "2026-12-19T16:26:09.330Z"
     },
     {
       "id": "ymove-page",
@@ -221,10 +221,10 @@
       "httpStatus": 200,
       "expectedStatus": 200,
       "ok": true,
-      "latencyMs": 540,
+      "latencyMs": 712,
       "contentType": "text/html",
       "liveNote": "Reachable",
-      "checkedAtUtc": "2026-12-09T10:21:35.465Z"
+      "checkedAtUtc": "2026-12-19T16:26:09.626Z"
     },
     {
       "id": "ymove-openapi",
@@ -236,10 +236,10 @@
       "httpStatus": 200,
       "expectedStatus": 200,
       "ok": true,
-      "latencyMs": 469,
+      "latencyMs": 513,
       "contentType": "application/json",
       "liveNote": "Reachable",
-      "checkedAtUtc": "2026-12-09T10:21:36.231Z"
+      "checkedAtUtc": "2026-12-19T16:26:10.799Z"
     },
     {
       "id": "ymove-mcp",
@@ -251,10 +251,10 @@
       "httpStatus": 401,
       "expectedStatus": 401,
       "ok": true,
-      "latencyMs": 123,
+      "latencyMs": 115,
       "contentType": "application/json",
       "liveNote": "HTTP 401 without X-API-Key header",
-      "checkedAtUtc": "2026-12-09T10:21:36.732Z"
+      "checkedAtUtc": "2026-12-19T16:26:11.347Z"
     }
   ],
   "liveCatalogCounts": {
@@ -268,39 +268,39 @@
       },
       "sourceUrl": "https://movekit.com/catalog.json",
       "httpStatus": 200,
-      "checkedAtUtc": "2026-12-09T10:21:36.982Z"
+      "checkedAtUtc": "2026-12-19T16:26:11.515Z"
     },
     "freeExerciseDb": {
-      "exercises": 880,
+      "exercises": 887,
       "sourceUrl": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/dist/exercises.json",
       "httpStatus": 200,
-      "checkedAtUtc": "2026-12-09T10:21:37.395Z"
+      "checkedAtUtc": "2026-12-19T16:26:11.587Z"
     },
     "hasaneyldrm": {
       "exercises": 1324,
       "sourceUrl": "https://raw.githubusercontent.com/hasaneyldrm/exercises-dataset/main/data/exercises.json",
       "httpStatus": 200,
-      "checkedAtUtc": "2026-12-09T10:21:38.624Z"
+      "checkedAtUtc": "2026-12-19T16:26:13.104Z"
     },
     "repdb": {
       "exercises": 708,
       "sourceUrl": "https://raw.githubusercontent.com/RepDB/exercise-dataset/main/exercises.json",
       "httpStatus": 200,
-      "checkedAtUtc": "2026-12-09T10:21:39.040Z"
+      "checkedAtUtc": "2026-12-19T16:26:13.172Z"
     },
     "exercisedbOss": {
       "exercises": 1500,
       "sourceUrl": "https://oss.exercisedb.dev/api/v1/exercises?limit=1",
       "httpStatus": 200,
-      "checkedAtUtc": "2026-12-09T10:21:39.080Z"
+      "checkedAtUtc": "2026-12-19T16:26:13.224Z"
     },
     "wger": {
-      "exercises": 982,
+      "exercises": 988,
       "images": 402,
       "videos": 178,
       "httpStatus": 200,
       "sourceUrl": "https://wger.de/api/v2/exerciseinfo/?limit=1",
-      "checkedAtUtc": "2026-12-09T10:21:39.256Z"
+      "checkedAtUtc": "2026-12-19T16:26:13.404Z"
     }
   },
   "mediaBenchmarks": {
@@ -326,7 +326,7 @@
             "url": "https://static.exercisedb.dev/media/EIeI8Vf.gif",
             "httpStatus": 200,
             "ok": true,
-            "latencyMs": 76,
+            "latencyMs": 52,
             "contentType": "image/gif",
             "contentLengthHeader": 124389,
             "bytes": 124389,
@@ -360,7 +360,7 @@
             "url": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Barbell_Bench_Press_-_Medium_Grip/0.jpg",
             "httpStatus": 200,
             "ok": true,
-            "latencyMs": 6,
+            "latencyMs": 12,
             "contentType": "image/jpeg",
             "contentLengthHeader": 72816,
             "bytes": 72816,
@@ -375,7 +375,7 @@
             "url": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Barbell_Bench_Press_-_Medium_Grip/1.jpg",
             "httpStatus": 200,
             "ok": true,
-            "latencyMs": 316,
+            "latencyMs": 10,
             "contentType": "image/jpeg",
             "contentLengthHeader": 72202,
             "bytes": 72202,
@@ -409,7 +409,7 @@
             "url": "https://raw.githubusercontent.com/hasaneyldrm/exercises-dataset/main/videos/0025-EIeI8Vf.gif",
             "httpStatus": 200,
             "ok": true,
-            "latencyMs": 159,
+            "latencyMs": 10,
             "contentType": "image/gif",
             "contentLengthHeader": 124389,
             "bytes": 124389,
@@ -428,28 +428,28 @@
         "variant": "480p H.264 MP4 preview (watermarked)",
         "motion": "animated",
         "fileCount": 1,
-        "totalBytes": 190092,
-        "totalKb": 185.6,
+        "totalBytes": 152048,
+        "totalKb": 148.5,
         "container": "MP4",
         "codec": "H.264 (avc1)",
-        "width": 864,
+        "width": 866,
         "height": 480,
         "frames": 200,
         "durationSeconds": 6.67,
-        "bytesPerKilopixel": 458.4,
+        "bytesPerKilopixel": 365.8,
         "allOk": true,
         "files": [
           {
             "url": "https://previews.movekit.com/exercises/barbell-bench-press/video.mp4",
             "httpStatus": 200,
             "ok": true,
-            "latencyMs": 60,
+            "latencyMs": 51,
             "contentType": "video/mp4",
-            "contentLengthHeader": 190092,
-            "bytes": 190092,
+            "contentLengthHeader": 152048,
+            "bytes": 152048,
             "container": "MP4",
             "codec": "H.264 (avc1)",
-            "width": 864,
+            "width": 866,
             "height": 480,
             "frames": 200,
             "durationSeconds": 6.67
@@ -477,7 +477,7 @@
             "url": "https://raw.githubusercontent.com/RepDB/exercise-dataset/main/images/flat/bench-press-start.webp",
             "httpStatus": 200,
             "ok": true,
-            "latencyMs": 362,
+            "latencyMs": 7,
             "contentType": "image/webp",
             "contentLengthHeader": 21554,
             "bytes": 21554,
@@ -492,7 +492,7 @@
             "url": "https://raw.githubusercontent.com/RepDB/exercise-dataset/main/images/flat/bench-press-peak.webp",
             "httpStatus": 200,
             "ok": true,
-            "latencyMs": 226,
+            "latencyMs": 10,
             "contentType": "image/webp",
             "contentLengthHeader": 23314,
             "bytes": 23314,
@@ -526,7 +526,7 @@
             "url": "https://static.exercisedb.dev/media/I4hDWkc.gif",
             "httpStatus": 200,
             "ok": true,
-            "latencyMs": 371,
+            "latencyMs": 31,
             "contentType": "image/gif",
             "contentLengthHeader": 87535,
             "bytes": 87535,
@@ -560,7 +560,7 @@
             "url": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Pushups/0.jpg",
             "httpStatus": 200,
             "ok": true,
-            "latencyMs": 181,
+            "latencyMs": 12,
             "contentType": "image/jpeg",
             "contentLengthHeader": 66786,
             "bytes": 66786,
@@ -575,7 +575,7 @@
             "url": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Pushups/1.jpg",
             "httpStatus": 200,
             "ok": true,
-            "latencyMs": 220,
+            "latencyMs": 16,
             "contentType": "image/jpeg",
             "contentLengthHeader": 64283,
             "bytes": 64283,
@@ -609,7 +609,7 @@
             "url": "https://raw.githubusercontent.com/hasaneyldrm/exercises-dataset/main/videos/0662-I4hDWkc.gif",
             "httpStatus": 200,
             "ok": true,
-            "latencyMs": 193,
+            "latencyMs": 12,
             "contentType": "image/gif",
             "contentLengthHeader": 87535,
             "bytes": 87535,
@@ -628,28 +628,28 @@
         "variant": "480p H.264 MP4 preview (watermarked)",
         "motion": "animated",
         "fileCount": 1,
-        "totalBytes": 415374,
-        "totalKb": 405.6,
+        "totalBytes": 388056,
+        "totalKb": 379,
         "container": "MP4",
         "codec": "H.264 (avc1)",
-        "width": 864,
+        "width": 866,
         "height": 480,
         "frames": 224,
         "durationSeconds": 7.47,
-        "bytesPerKilopixel": 1001.6,
+        "bytesPerKilopixel": 933.5,
         "allOk": true,
         "files": [
           {
             "url": "https://previews.movekit.com/exercises/push-up/video.mp4",
             "httpStatus": 200,
             "ok": true,
-            "latencyMs": 21,
+            "latencyMs": 16,
             "contentType": "video/mp4",
-            "contentLengthHeader": 415374,
-            "bytes": 415374,
+            "contentLengthHeader": 388056,
+            "bytes": 388056,
             "container": "MP4",
             "codec": "H.264 (avc1)",
-            "width": 864,
+            "width": 866,
             "height": 480,
             "frames": 224,
             "durationSeconds": 7.47
@@ -677,7 +677,7 @@
             "url": "https://raw.githubusercontent.com/RepDB/exercise-dataset/main/images/flat/push-up-start.webp",
             "httpStatus": 200,
             "ok": true,
-            "latencyMs": 162,
+            "latencyMs": 9,
             "contentType": "image/webp",
             "contentLengthHeader": 14358,
             "bytes": 14358,
@@ -692,7 +692,7 @@
             "url": "https://raw.githubusercontent.com/RepDB/exercise-dataset/main/images/flat/push-up-peak.webp",
             "httpStatus": 200,
             "ok": true,
-            "latencyMs": 198,
+            "latencyMs": 8,
             "contentType": "image/webp",
             "contentLengthHeader": 15476,
             "bytes": 15476,
@@ -726,7 +726,7 @@
             "url": "https://static.exercisedb.dev/media/qXTaZnJ.gif",
             "httpStatus": 200,
             "ok": true,
-            "latencyMs": 223,
+            "latencyMs": 32,
             "contentType": "image/gif",
             "contentLengthHeader": 88019,
             "bytes": 88019,
@@ -760,7 +760,7 @@
             "url": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Barbell_Squat/0.jpg",
             "httpStatus": 200,
             "ok": true,
-            "latencyMs": 5,
+            "latencyMs": 10,
             "contentType": "image/jpeg",
             "contentLengthHeader": 72823,
             "bytes": 72823,
@@ -775,7 +775,7 @@
             "url": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Barbell_Squat/1.jpg",
             "httpStatus": 200,
             "ok": true,
-            "latencyMs": 316,
+            "latencyMs": 15,
             "contentType": "image/jpeg",
             "contentLengthHeader": 71334,
             "bytes": 71334,
@@ -809,7 +809,7 @@
             "url": "https://raw.githubusercontent.com/hasaneyldrm/exercises-dataset/main/videos/0043-qXTaZnJ.gif",
             "httpStatus": 200,
             "ok": true,
-            "latencyMs": 176,
+            "latencyMs": 16,
             "contentType": "image/gif",
             "contentLengthHeader": 88019,
             "bytes": 88019,
@@ -828,28 +828,28 @@
         "variant": "480p H.264 MP4 preview (watermarked)",
         "motion": "animated",
         "fileCount": 1,
-        "totalBytes": 200574,
-        "totalKb": 195.9,
+        "totalBytes": 153980,
+        "totalKb": 150.4,
         "container": "MP4",
         "codec": "H.264 (avc1)",
-        "width": 864,
+        "width": 866,
         "height": 480,
         "frames": 232,
         "durationSeconds": 7.73,
-        "bytesPerKilopixel": 483.6,
+        "bytesPerKilopixel": 370.4,
         "allOk": true,
         "files": [
           {
             "url": "https://previews.movekit.com/exercises/barbell-squat/video.mp4",
             "httpStatus": 200,
             "ok": true,
-            "latencyMs": 20,
+            "latencyMs": 26,
             "contentType": "video/mp4",
-            "contentLengthHeader": 200574,
-            "bytes": 200574,
+            "contentLengthHeader": 153980,
+            "bytes": 153980,
             "container": "MP4",
             "codec": "H.264 (avc1)",
-            "width": 864,
+            "width": 866,
             "height": 480,
             "frames": 232,
             "durationSeconds": 7.73
@@ -877,7 +877,7 @@
             "url": "https://raw.githubusercontent.com/RepDB/exercise-dataset/main/images/flat/squat-start.webp",
             "httpStatus": 200,
             "ok": true,
-            "latencyMs": 227,
+            "latencyMs": 15,
             "contentType": "image/webp",
             "contentLengthHeader": 15622,
             "bytes": 15622,
@@ -892,7 +892,7 @@
             "url": "https://raw.githubusercontent.com/RepDB/exercise-dataset/main/images/flat/squat-peak.webp",
             "httpStatus": 200,
             "ok": true,
-            "latencyMs": 207,
+            "latencyMs": 9,
             "contentType": "image/webp",
             "contentLengthHeader": 17830,
             "bytes": 17830,
@@ -945,11 +945,11 @@
         "variant": "480p H.264 MP4 preview (watermarked)",
         "motion": "animated",
         "sampleCount": 3,
-        "avgBytes": 268680,
-        "avgKb": 262.4,
-        "resolution": "864x480",
+        "avgBytes": 231361,
+        "avgKb": 225.9,
+        "resolution": "866x480",
         "codec": "H.264 (avc1)",
-        "avgBytesPerKilopixel": 647.9
+        "avgBytesPerKilopixel": 556.6
       },
       {
         "provider": "RepDB",
@@ -991,7 +991,7 @@
         "url": "https://assets.exercisedb.dev/media/qU7GQpl.gif",
         "httpStatus": 200,
         "ok": true,
-        "latencyMs": 51,
+        "latencyMs": 56,
         "contentType": "image/gif",
         "contentLengthHeader": 338316,
         "bytes": 338316,
@@ -1011,7 +1011,7 @@
         "url": "https://assets.exercisedb.dev/media/bqZjg7F.gif",
         "httpStatus": 200,
         "ok": true,
-        "latencyMs": 34,
+        "latencyMs": 39,
         "contentType": "image/gif",
         "contentLengthHeader": 827164,
         "bytes": 827164,
@@ -1031,7 +1031,7 @@
         "url": "https://assets.exercisedb.dev/media/Ec7u4jR.gif",
         "httpStatus": 200,
         "ok": true,
-        "latencyMs": 11,
+        "latencyMs": 38,
         "contentType": "image/gif",
         "contentLengthHeader": 1142125,
         "bytes": 1142125,
@@ -1051,7 +1051,7 @@
         "url": "https://assets.exercisedb.dev/media/q61OKxC.gif",
         "httpStatus": 200,
         "ok": true,
-        "latencyMs": 25,
+        "latencyMs": 50,
         "contentType": "image/gif",
         "contentLengthHeader": 1770792,
         "bytes": 1770792,
@@ -1071,18 +1071,18 @@
         "url": "https://previews.movekit.com/exercises/barbell-bench-press/video.mp4",
         "httpStatus": 200,
         "ok": true,
-        "latencyMs": 21,
+        "latencyMs": 28,
         "contentType": "video/mp4",
-        "contentLengthHeader": 190092,
-        "bytes": 190092,
+        "contentLengthHeader": 152048,
+        "bytes": 152048,
         "container": "MP4",
         "codec": "H.264 (avc1)",
-        "width": 864,
+        "width": 866,
         "height": 480,
         "frames": 200,
         "durationSeconds": 6.67,
-        "kb": 185.6,
-        "bytesPerKilopixel": 458.4
+        "kb": 148.5,
+        "bytesPerKilopixel": 365.8
       },
       {
         "provider": "ExerciseDB V2",
@@ -1091,7 +1091,7 @@
         "url": "https://cdn.exercisedb.dev/videos/Trn4QDW/41n2hxnFMotsXTj3__Barbell-Bench-Press_Chest2_.mp4",
         "httpStatus": 200,
         "ok": true,
-        "latencyMs": 41,
+        "latencyMs": 49,
         "contentType": "video/mp4",
         "contentLengthHeader": 330327,
         "bytes": 330327,
@@ -1147,14 +1147,14 @@
       "measuredSampleLabel": "2 static JPGs",
       "selfHostingAndOffline": "Yes: full self-hosting, offline bundling, modification, and commercial use permitted under Unlicense (public domain)",
       "selfHostingQuote": "This is free and unencumbered software released into the public domain.",
-      "selfHostingSourceUrl": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/LICENSE.md",
+      "selfHostingSourceUrl": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/LICENSE",
       "tokenExpiry": "None (static files in GitHub repo)",
       "tokenExpirySourceUrl": "https://github.com/yuhonas/free-exercise-db",
       "apiKeyRequired": "No (static JSON and JPG files; no hosted API)",
       "mcpSupport": "None (static repository)",
       "pricingModel": "Free (Unlicense, public domain, no attribution required)",
-      "pricingSourceUrl": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/LICENSE.md",
-      "resolvedExerciseCount": "880 (live JSON)",
+      "pricingSourceUrl": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/LICENSE",
+      "resolvedExerciseCount": "887 (live JSON)",
       "resolvedSampleSize": "136.8 KB avg (850x567, 2 static JPGs)"
     },
     {
@@ -1205,7 +1205,7 @@
       "pricingModel": "One-time purchase: $4.99 individual clips or packs from $199 (Starter, 175) to $399 (Complete Pack, 697), including API access and 12 months of qualifying new releases",
       "pricingSourceUrl": "https://movekit.com/pricing",
       "resolvedExerciseCount": "697 (live JSON)",
-      "resolvedSampleSize": "262.4 KB avg (864x480, 480p MP4 preview)"
+      "resolvedSampleSize": "225.9 KB avg (866x480, 480p MP4 preview)"
     },
     {
       "id": "musclewiki",
@@ -1279,7 +1279,7 @@
       "mcpSupport": "No first-party MCP server (third-party community MCP wrappers exist)",
       "pricingModel": "Free and open source (AGPL-3.0 code; per-asset Creative Commons / ODbL media licenses)",
       "pricingSourceUrl": "https://github.com/wger-project/wger",
-      "resolvedExerciseCount": "982 exercises, 402 images, 178 videos (live API)",
+      "resolvedExerciseCount": "988 exercises, 402 images, 178 videos (live API)",
       "resolvedSampleSize": "Public community assets (no API key required); size and format vary widely per exercise"
     },
     {
@@ -1342,17 +1342,17 @@
       "needle": "Monday at 00:00 UTC",
       "httpStatus": 200,
       "verified": true,
-      "checkedAtUtc": "2026-12-09T10:21:43.560Z"
+      "checkedAtUtc": "2026-12-19T16:26:14.783Z"
     },
     {
       "id": "free-exercise-db-public-domain",
       "provider": "free-exercise-db",
       "claim": "Unlicense public domain dedication",
-      "url": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/LICENSE.md",
+      "url": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/LICENSE",
       "needle": "released into the public domain",
       "httpStatus": 200,
       "verified": true,
-      "checkedAtUtc": "2026-12-09T10:21:43.768Z"
+      "checkedAtUtc": "2026-12-19T16:26:15.067Z"
     },
     {
       "id": "hasaneyldrm-media-exception",
@@ -1362,7 +1362,7 @@
       "needle": "cloning this repo is not a license",
       "httpStatus": 200,
       "verified": true,
-      "checkedAtUtc": "2026-12-09T10:21:43.950Z"
+      "checkedAtUtc": "2026-12-19T16:26:15.075Z"
     },
     {
       "id": "movekit-metadata-ccby",
@@ -1372,7 +1372,7 @@
       "needle": "Licensed under CC BY 4.0",
       "httpStatus": 200,
       "verified": true,
-      "checkedAtUtc": "2026-12-09T10:21:44.146Z"
+      "checkedAtUtc": "2026-12-19T16:26:15.087Z"
     },
     {
       "id": "movekit-paid-self-hosting",
@@ -1382,7 +1382,7 @@
       "needle": "storage or a delivery network the Licensee controls",
       "httpStatus": 200,
       "verified": true,
-      "checkedAtUtc": "2026-12-09T10:21:44.275Z"
+      "checkedAtUtc": "2026-12-19T16:26:15.159Z"
     },
     {
       "id": "musclewiki-no-storage",
@@ -1392,7 +1392,7 @@
       "needle": "No permanent local or remote storage of media",
       "httpStatus": 200,
       "verified": true,
-      "checkedAtUtc": "2026-12-09T10:21:44.545Z"
+      "checkedAtUtc": "2026-12-19T16:26:15.260Z"
     },
     {
       "id": "musclewiki-token-15m",
@@ -1402,7 +1402,7 @@
       "needle": "15-minute lifetime",
       "httpStatus": 200,
       "verified": true,
-      "checkedAtUtc": "2026-12-09T10:21:44.545Z"
+      "checkedAtUtc": "2026-12-19T16:26:15.260Z"
     },
     {
       "id": "repdb-no-redistribution",
@@ -1412,7 +1412,7 @@
       "needle": "No redistribution as a dataset",
       "httpStatus": 200,
       "verified": true,
-      "checkedAtUtc": "2026-12-09T10:21:44.752Z"
+      "checkedAtUtc": "2026-12-19T16:26:15.274Z"
     },
     {
       "id": "workoutx-no-self-hosting",
@@ -1422,7 +1422,7 @@
       "needle": "is not permitted on any plan",
       "httpStatus": 200,
       "verified": true,
-      "checkedAtUtc": "2026-12-09T10:21:44.854Z"
+      "checkedAtUtc": "2026-12-19T16:26:15.384Z"
     },
     {
       "id": "workoutx-24h-expiry",
@@ -1432,7 +1432,7 @@
       "needle": "expire 24",
       "httpStatus": 200,
       "verified": true,
-      "checkedAtUtc": "2026-12-09T10:21:44.854Z"
+      "checkedAtUtc": "2026-12-19T16:26:15.384Z"
     },
     {
       "id": "ymove-48h-expiry",
@@ -1442,7 +1442,7 @@
       "needle": "Expires after 48 hours",
       "httpStatus": 200,
       "verified": true,
-      "checkedAtUtc": "2026-12-09T10:21:45.339Z"
+      "checkedAtUtc": "2026-12-19T16:26:15.637Z"
     },
     {
       "id": "ymove-separate-self-host",
@@ -1452,7 +1452,7 @@
       "needle": "Self-hosting is a separate license",
       "httpStatus": 200,
       "verified": true,
-      "checkedAtUtc": "2026-12-09T10:21:45.785Z"
+      "checkedAtUtc": "2026-12-19T16:26:16.296Z"
     }
   ]
 }
